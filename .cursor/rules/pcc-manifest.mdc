@@ -1,0 +1,69 @@
+---
+description: PCC — отслеживаемость процессов, портов и ссылок через .pcc/project.json
+alwaysApply: true
+---
+
+# PCC manifest (отслеживаемость)
+
+**Источник правды:** `.pcc/project.json` в корне **этого** репозитория. Схема: `project-control-center/schemas/project.schema.json` (в монорепо) или копия с `$schema` как в существующих manifest.
+
+PCC **не** узнаёт о скрипте из одного запуска в терминале. Карточка в dashboard = валидный manifest + register/discover/refresh в PCC.
+
+## Когда обязательно править manifest
+
+Добавляешь, меняешь или удаляешь любое из:
+
+- долгоживущий процесс (сервер, бот, watcher, `npm run dev`, `uvicorn`, и т.п.);
+- привязку к **порту** или **URL** (localhost, LAN, GitHub Pages);
+- команду, которую пользователь или агент **будут запускать снова** для работы над проектом;
+- зависимость «сначала поднять X, потом Y».
+
+**Не** добавлять: разовые миграции, тесты, `git`, сборку без слушающего порта (если пользователь не просит видимость в PCC).
+
+## Как описать process
+
+| Кто запускает | `management` | Обязательно в manifest |
+|---------------|--------------|-------------------------|
+| Старт/стоп из PCC dashboard | `managed` | `runtime` (`command`, `cwd`, `args`), `startup`, по возможности `healthcheck` |
+| Агент, Cursor, терминал, IDE | `observed` | `ports`, `endpoints`, `healthcheck` — **без** PID и статусов |
+
+Правила:
+
+- `id` проекта и каждого process — `^[a-z][a-z0-9-]*$`, стабильные; не переименовывать без причины (ломает registry).
+- `cwd` в `runtime` — относительно корня репо (`"."` или подпапка).
+- Каждый публичный или dev URL → `endpoints[]` (`id`, `name`, `url`, `type`).
+- Каждый слушающий порт → `ports[]`; дублировать порт из URL в `endpoints` допустимо.
+- `127.0.0.1` / loopback в manifest; перед тем как дать пользователю ссылку — поднять сервис (см. live-links).
+
+Минимальный каркас нового репо:
+
+```json
+{
+  "$schema": "https://local.invalid/pcc/project.schema.json",
+  "schema_version": "1.0",
+  "id": "<kebab-id>",
+  "name": "<Human Name>",
+  "processes": []
+}
+```
+
+## Чеклист агента (закрытие задачи с процессами/ссылками)
+
+1. Создать или обновить `.pcc/project.json`; `id` проекта не конфликтует с другими репо на машине.
+2. Все новые/изменённые сервисы отражены в `processes[]` (имена совпадают с тем, что говоришь пользователю).
+3. Manifest валиден по schema (required: `schema_version`, `id`, `name`, `processes`; у `managed` — `runtime`).
+4. **Синхронизация с PCC** (если API доступен — `GET http://127.0.0.1:8765/health` → 200):
+   - первый раз: `POST /api/v1/projects/register` body `{"path":"<абсолютный путь к корню репо>"}`;
+   - повтор после правок: `POST /api/v1/projects/<id>/refresh`;
+   - альтернатива: discovery scan в UI (если корень уже в discovery roots).
+5. Если API недоступен — в ответе пользователю явно: «нужен Register или discovery scan после сохранения manifest».
+6. В коммит включать `.pcc/project.json` вместе с кодом/скриптами, которые он описывает.
+
+## Запрещено в manifest
+
+- PID, статусы, логи, секреты (токены, пароли), содержимое `.env`.
+- Выдуманные URL или порты, которые процесс не открывает.
+
+## Ссылка на эталон
+
+Полный пример process: `project-control-center/backend/tests/fixtures/media_hub.project.json`.

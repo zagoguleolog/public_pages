@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Media Hub ЦАВТ ВШЭ — экран не в сети</title>
+  <link rel="stylesheet" href="fonts/hse-sans.css" />
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="stage-wrap">
+    <div class="stage" id="stage">
+      <header class="topbar">
+        <div class="brand">
+          <span class="dot" aria-hidden="true"></span>
+          <div class="brand-title">НИУ ВШЭ<span class="brand-city">Санкт-Петербург</span></div>
+        </div>
+        <div class="header-label">MEDIA HUB ЦАВТ<span>флот экранов</span></div>
+        <div class="clock-panel">
+          <div class="clock" id="clock">--:--</div>
+          <div class="clock-meta">МОСКОВСКОЕ ВРЕМЯ</div>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="slide">
+          <div class="body">
+            <h1 class="title">Media Hub ЦАВТ ВШЭ</h1>
+            <p class="lead">Система дистанционного администрирования флота экранов</p>
+
+            <div class="scheme" aria-hidden="true">
+              <svg viewBox="0 0 920 780" preserveAspectRatio="xMidYMid meet">
+                <!-- Control ↔ Media -->
+                <path class="edge edge-orch" d="M 460 118 Q 320 250 460 300" />
+                <!-- Control → Anchor -->
+                <path class="edge edge-ctrl" d="M 460 118 Q 620 380 460 560" />
+                <!-- Media → Anchor -->
+                <path class="edge edge-media" d="M 460 300 Q 280 430 460 560" />
+
+                <!-- Fleet links (static) -->
+                <path class="edge edge-fleet-c" d="M 460 118 Q 220 160 168 248" />
+                <path class="edge edge-fleet-m" d="M 460 300 Q 260 270 168 248" />
+                <path class="edge edge-fleet-c" d="M 460 118 Q 700 150 752 236" />
+                <path class="edge edge-fleet-m" d="M 460 300 Q 680 250 752 236" />
+                <path class="edge edge-fleet-c" d="M 460 118 Q 180 320 140 420" />
+                <path class="edge edge-fleet-m" d="M 460 300 Q 240 360 140 420" />
+                <path class="edge edge-fleet-c" d="M 460 118 Q 760 330 790 430" />
+                <path class="edge edge-fleet-m" d="M 460 300 Q 700 370 790 430" />
+                <path class="edge edge-fleet-c" d="M 460 118 Q 250 480 220 520" />
+                <path class="edge edge-fleet-m" d="M 460 300 Q 300 470 220 520" />
+                <path class="edge edge-fleet-c" d="M 460 118 Q 680 490 710 540" />
+                <path class="edge edge-fleet-m" d="M 460 300 Q 640 480 710 540" />
+                <path class="edge edge-fleet-c" d="M 460 118 Q 360 200 300 210" />
+                <path class="edge edge-fleet-m" d="M 460 300 Q 340 240 300 210" />
+                <path class="edge edge-fleet-c" d="M 460 118 Q 580 190 640 200" />
+                <path class="edge edge-fleet-m" d="M 460 300 Q 580 230 640 200" />
+
+                <text class="plane-tag" x="300" y="210">Control Plane</text>
+                <text class="plane-tag" x="620" y="210">Media Plane</text>
+
+                <!-- Control Server -->
+                <g class="node node-control">
+                  <circle class="ring" cx="460" cy="118" r="46" />
+                  <circle class="ring mid" cx="460" cy="118" r="34" />
+                  <circle class="core" cx="460" cy="118" r="22" />
+                  <text class="label" x="460" y="182">Control Server</text>
+                  <text class="sub" x="460" y="202">Control Plane</text>
+                </g>
+
+                <!-- Media Server -->
+                <g class="node node-media">
+                  <circle class="ring" cx="460" cy="300" r="46" />
+                  <circle class="ring mid" cx="460" cy="300" r="34" />
+                  <circle class="core" cx="460" cy="300" r="22" />
+                  <text class="label" x="460" y="364">Media Server</text>
+                  <text class="sub" x="460" y="384">MediaMTX · Media Plane</text>
+                </g>
+
+                <!-- Fleet units -->
+                <g class="node node-fleet">
+                  <circle class="ring" cx="168" cy="248" r="28" />
+                  <circle class="core" cx="168" cy="248" r="13" />
+                  <text class="fleet-label" x="168" y="290">TV-01</text>
+                </g>
+                <g class="node node-fleet">
+                  <circle class="ring" cx="752" cy="236" r="28" />
+                  <circle class="core" cx="752" cy="236" r="13" />
+                  <text class="fleet-label" x="752" y="278">TV-02</text>
+                </g>
+                <g class="node node-fleet">
+                  <circle class="ring" cx="140" cy="420" r="28" />
+                  <circle class="core" cx="140" cy="420" r="13" />
+                  <text class="fleet-label" x="140" y="462">TV-03</text>
+                </g>
+                <g class="node node-fleet">
+                  <circle class="ring" cx="790" cy="430" r="28" />
+                  <circle class="core" cx="790" cy="430" r="13" />
+                  <text class="fleet-label" x="790" y="472">TV-04</text>
+                </g>
+                <g class="node node-fleet">
+                  <circle class="ring" cx="220" cy="520" r="28" />
+                  <circle class="core" cx="220" cy="520" r="13" />
+                  <text class="fleet-label" x="220" y="562">TV-05</text>
+                </g>
+                <g class="node node-fleet">
+                  <circle class="ring" cx="710" cy="540" r="28" />
+                  <circle class="core" cx="710" cy="540" r="13" />
+                  <text class="fleet-label" x="710" y="582">TV-06</text>
+                </g>
+                <g class="node node-fleet">
+                  <circle class="ring" cx="300" cy="210" r="28" />
+                  <circle class="core" cx="300" cy="210" r="13" />
+                  <text class="fleet-label" x="300" y="252">TV-07</text>
+                </g>
+                <g class="node node-fleet">
+                  <circle class="ring" cx="640" cy="200" r="28" />
+                  <circle class="core" cx="640" cy="200" r="13" />
+                  <text class="fleet-label" x="640" y="242">TV-08</text>
+                </g>
+
+                <!-- This screen (anchor, offline) -->
+                <g class="node node-anchor">
+                  <circle class="glow" cx="460" cy="560" r="68" />
+                  <circle class="ring" cx="460" cy="560" r="58" />
+                  <circle class="ring mid" cx="460" cy="560" r="42" />
+                  <circle class="core" cx="460" cy="560" r="28" />
+                  <text class="label" x="460" y="640">Этот экран</text>
+                  <text class="sub offline" x="460" y="662">offline · Display</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div class="factsbar">
+        <span class="badge">ЦАВТ</span>
+        <span class="text">Центр аудиовизуальных технологий · НИУ ВШЭ — Санкт-Петербург</span>
+      </div>
+
+      <footer class="bottombar">
+        <div class="bb-left">
+          <div class="bb-title">Этот экран сейчас не в сети</div>
+          <div class="bb-sub">Как только он снова к ней подключится — мы покажем на нём новостную страницу ВШЭ</div>
+        </div>
+        <div class="bb-right">
+          <div class="chip"><span class="k">статус</span><span class="v">offline</span></div>
+          <div class="chip"><span class="k">ожидание</span><span class="v">новости ВШЭ</span></div>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

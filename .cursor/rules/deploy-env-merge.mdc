@@ -1,0 +1,12 @@
+---
+description: Деплой — мердж секретов (если появятся), не затирать серверный env
+alwaysApply: true
+---
+
+# Deploy: merge secrets
+
+GitHub Pages обычно без серверного `.env`. Если появится серверный env / secrets:
+
+1. Не копировать локальный `.env` поверх серверного.
+2. Точечный ключ: `/root/server-docs/bin/merge-env-key.sh`; не `cat` `.env`.
+3. Канон: user rule `deploy-env-merge`.

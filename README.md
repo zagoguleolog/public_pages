@@ -32,6 +32,7 @@
 | Зацикленный stop-motion ролик «конфа» | https://zagoguleolog.github.io/public_pages/stopmotion-confa/ |
 | Тестовая лента новостей с баннером «испытания до понедельника» | https://zagoguleolog.github.io/public_pages/test-until-monday/ |
 | Демо мобильного UI Media Hub | https://zagoguleolog.github.io/public_pages/media_hub_mobile_demo.html |
+| Media Hub ЦАВТ: статичная афиша флота + «экран не в сети» (портрет 1080×1920) | https://zagoguleolog.github.io/public_pages/media-hub-offline/ |
 | Скрытая служебная страница (noindex; ключ только в `#fragment`) | https://zagoguleolog.github.io/public_pages/x/1facbbb5fc240b8454485be53602d029/ |
 
 Синхронизация временного плеера на нескольких ТВ: `...?startAt=<unix_ms>`.
