@@ -29,6 +29,7 @@
 | Новости кампуса HSE, вертикальный экран 1080×1920 | https://zagoguleolog.github.io/public_pages/hse-news/vertical/ |
 | Новости кампуса HSE, упрощённый 16:9 под LG webOS 1.4 | https://zagoguleolog.github.io/public_pages/hse-news/lg-horizontal/ |
 | Временный плеер: вертикальные новости + 3 фото (цикл 6 мин); Android shell A, iframe-новости не baseline A | https://zagoguleolog.github.io/public_pages/temporary-news-page/ |
+| Плеер: новости HSE (`?mh=1`, 60 с) + постер RBC Mstrsk (30 с); цикл 90 с | https://zagoguleolog.github.io/public_pages/hse-news-rbc-mstrsk/ |
 | Зацикленный stop-motion ролик «конфа» | https://zagoguleolog.github.io/public_pages/stopmotion-confa/ |
 | Тестовая лента новостей с баннером «испытания до понедельника» | https://zagoguleolog.github.io/public_pages/test-until-monday/ |
 | Демо мобильного UI Media Hub | https://zagoguleolog.github.io/public_pages/media_hub_mobile_demo.html |
