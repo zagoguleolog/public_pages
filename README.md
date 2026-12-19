@@ -37,6 +37,7 @@
 | Media Hub ЦАВТ: статичная афиша флота + «экран не в сети» (портрет 1080×1920) | https://zagoguleolog.github.io/public_pages/media-hub-offline/ |
 | Скрытая служебная страница (noindex; ключ только в `#fragment`) | https://zagoguleolog.github.io/public_pages/x/1facbbb5fc240b8454485be53602d029/ |
 | Код с агентами — интерактивная презентация для начинающих разработчиков (28 слайдов, светлая тема) | https://zagoguleolog.github.io/public_pages/code-with-agents/ |
+| Код с агентами — версия 2: редакционная графика, интерактивные векторные схемы и 28 слайдов | https://zagoguleolog.github.io/public_pages/code-with-agents-v2/ |
 
 Синхронизация временного плеера на нескольких ТВ: `...?startAt=<unix_ms>`.
 
