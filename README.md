@@ -10,6 +10,7 @@
 
 | Платформа | Документ |
 | --- | --- |
+| «Я говорю» — интерактивный разбор ритма по тактам с аудио и метрономом | https://zagoguleolog.github.io/public_pages/ya-govoryu/ |
 | Android Edge (APK WebView) | [media_hub → android-apk/web-page-compatibility.md](https://github.com/zagoguleolog/media_hub/blob/main/docs/features/android-apk/web-page-compatibility.md) — baseline **A** (~Chrome 70): без CSS Grid / `inset` / ES2020 как единственного пути; nested `iframe` на чужой SPA — не baseline |
 | LG webOS 1.4 | [media_hub → lg-webos/web-page-compatibility.md](https://github.com/zagoguleolog/media_hub/blob/main/docs/features/lg-webos/web-page-compatibility.md) |
 
