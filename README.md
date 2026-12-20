@@ -25,6 +25,7 @@
 
 | Что это | URL |
 | --- | --- |
+| Immortal Onion — Triggers. Разбор по тактам с аудио и метрономом | https://zagoguleolog.github.io/public_pages/triggers/ |
 | Converge — Concubine. Разбор по тактам с аудио и метрономом | https://zagoguleolog.github.io/public_pages/concubine/ |
 | «Я говорю» — интерактивный разбор ритма по тактам с аудио и метрономом | https://zagoguleolog.github.io/public_pages/ya-govoryu/ |
 | Новости кампуса HSE, 16:9 для LG webOS (корень сайта) | https://zagoguleolog.github.io/public_pages/ |
