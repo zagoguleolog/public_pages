@@ -10,7 +10,6 @@
 
 | Платформа | Документ |
 | --- | --- |
-| «Я говорю» — интерактивный разбор ритма по тактам с аудио и метрономом | https://zagoguleolog.github.io/public_pages/ya-govoryu/ |
 | Android Edge (APK WebView) | [media_hub → android-apk/web-page-compatibility.md](https://github.com/zagoguleolog/media_hub/blob/main/docs/features/android-apk/web-page-compatibility.md) — baseline **A** (~Chrome 70): без CSS Grid / `inset` / ES2020 как единственного пути; nested `iframe` на чужой SPA — не baseline |
 | LG webOS 1.4 | [media_hub → lg-webos/web-page-compatibility.md](https://github.com/zagoguleolog/media_hub/blob/main/docs/features/lg-webos/web-page-compatibility.md) |
 
@@ -26,6 +25,8 @@
 
 | Что это | URL |
 | --- | --- |
+| Converge — Concubine. Разбор по тактам с аудио и метрономом | https://zagoguleolog.github.io/public_pages/concubine/ |
+| «Я говорю» — интерактивный разбор ритма по тактам с аудио и метрономом | https://zagoguleolog.github.io/public_pages/ya-govoryu/ |
 | Новости кампуса HSE, 16:9 для LG webOS (корень сайта) | https://zagoguleolog.github.io/public_pages/ |
 | Новости кампуса HSE, вертикальный экран 1080×1920 | https://zagoguleolog.github.io/public_pages/hse-news/vertical/ |
 | Новости кампуса HSE, упрощённый 16:9 под LG webOS 1.4 | https://zagoguleolog.github.io/public_pages/hse-news/lg-horizontal/ |
