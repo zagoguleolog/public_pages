@@ -1,0 +1,28 @@
+{
+  "$schema": "https://local.invalid/pcc/project.schema.json",
+  "schema_version": "1.0",
+  "id": "public-pages",
+  "name": "public_pages",
+  "processes": [
+    {
+      "id": "github-pages",
+      "name": "GitHub Pages",
+      "management": "observed",
+      "description": "Статический сайт, публикуемый GitHub Pages из main, корень репозитория.",
+      "ports": [],
+      "endpoints": [
+        {
+          "id": "bass-performance",
+          "name": "Бас-гитара — черновой анализ ритма",
+          "url": "https://zagoguleolog.github.io/public_pages/bass-performance/",
+          "type": "web"
+        }
+      ],
+      "healthcheck": {
+        "type": "http",
+        "target": "https://zagoguleolog.github.io/public_pages/bass-performance/",
+        "expected_status": [200]
+      }
+    }
+  ]
+}

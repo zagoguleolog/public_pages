@@ -25,6 +25,7 @@
 
 | Что это | URL |
 | --- | --- |
+| Бас-гитара — черновая сетка атак и кандидаты пульса, аудио и щелчки; без слуховой проверки | https://zagoguleolog.github.io/public_pages/bass-performance/ |
 | Immortal Onion — Triggers. Разбор по тактам с аудио и метрономом | https://zagoguleolog.github.io/public_pages/triggers/ |
 | Converge — Concubine. Разбор по тактам с аудио и метрономом | https://zagoguleolog.github.io/public_pages/concubine/ |
 | «Я говорю» — интерактивный разбор ритма по тактам с аудио и метрономом | https://zagoguleolog.github.io/public_pages/ya-govoryu/ |
