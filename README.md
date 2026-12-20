@@ -25,6 +25,7 @@
 
 | Что это | URL |
 | --- | --- |
+| Барабаны и контрабас — видео с синхронной анимацией ритма | https://zagoguleolog.github.io/public_pages/drum-pulse/ |
 | Бас-гитара — черновая сетка атак и кандидаты пульса, аудио и щелчки; без слуховой проверки | https://zagoguleolog.github.io/public_pages/bass-performance/ |
 | Immortal Onion — Triggers. Разбор по тактам с аудио и метрономом | https://zagoguleolog.github.io/public_pages/triggers/ |
 | Converge — Concubine. Разбор по тактам с аудио и метрономом | https://zagoguleolog.github.io/public_pages/concubine/ |
